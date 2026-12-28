@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ateeq Hairdresser — عتیق ہیئر ڈریسر، ایبٹ آباد</title>
+<meta name="description" content="Ateeq Hairdresser Abbottabad — concept preview by Bansol. Sample prices. کرسی آپ کی، اسٹائل ہمارا۔">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A0A0B;
+  --panel:#161618;
+  --paper:#FFFFFF;
+  --grey:#9A9AA0;
+  --red:#E63329;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  color-scheme:dark;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);color:var(--paper);
+  font-family:"Archivo",system-ui,sans-serif;
+  overflow-x:hidden;
+  padding-bottom:96px;
+}
+::selection{background:var(--red);color:var(--paper)}
+.urdu{font-family:"Noto Nastaliq Urdu",serif}
+button{font-family:inherit;cursor:pointer}
+img,svg{display:block;max-width:100%}
+
+/* ---------- shared ---------- */
+section{position:relative;padding:clamp(56px,10vw,120px) clamp(20px,5vw,72px);max-width:1440px;margin:0 auto}
+.kicker{
+  display:flex;align-items:center;gap:14px;
+  font-size:12px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--grey);
+  margin-bottom:10px;
+}
+.kicker::after{content:"";flex:1;height:1px;background:#2A2A2E}
+.kicker b{color:var(--red);font-weight:800}
+.sec-title{
+  font-family:"Anton",sans-serif;text-transform:uppercase;
+  font-size:clamp(52px,11vw,150px);line-height:.92;letter-spacing:-.01em;
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:.18em;
+}
+.sec-title .urdu{
+  font-size:.72em;line-height:1.9;color:var(--red);letter-spacing:0;text-transform:none;
+  transform:translateY(.08em);
+}
+.sec-sub{margin-top:14px;font-size:clamp(15px,2vw,18px);line-height:1.55;color:var(--grey);max-width:56ch}
+.sec-sub .urdu{color:var(--paper);font-size:1.12em;line-height:2}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.sample-tag{
+  display:inline-block;border:1px solid var(--red);color:var(--red);
+  font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+  padding:6px 12px;border-radius:999px;
+}
+
+/* barber pole stripes */
+.pole{
+  background:repeating-linear-gradient(-45deg,var(--red) 0 26px,var(--paper) 26px 52px,var(--ink) 52px 78px,var(--paper) 78px 104px);
+  background-size:147px 147px;
+  animation:poleMove 1.6s linear infinite;
+}
+@keyframes poleMove{from{background-position:0 0}to{background-position:147px 0}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:40px;overflow:hidden}
+.hero-pole{position:absolute;top:0;bottom:0;width:clamp(18px,3.4vw,44px)}
+.hero-pole.left{left:0}
+.hero-pole.right{right:0}
+.hero-inner{padding:0 clamp(8px,4vw,56px)}
+.hero-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:clamp(18px,4vw,40px)}
+.hero-top .place{font-size:12px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--grey)}
+.hero-top .place b{color:var(--paper)}
+.hero-urdu{
+  font-family:"Noto Nastaliq Urdu",serif;font-weight:700;
+  font-size:clamp(110px,24vw,340px);line-height:1.55;color:var(--paper);
+  text-align:center;margin-top:-.35em;
+}
+.hero-urdu span{color:var(--red)}
+.hero-latin{
+  font-family:"Anton",sans-serif;text-transform:uppercase;text-align:center;
+  font-size:clamp(64px,15.5vw,224px);line-height:.9;letter-spacing:.02em;
+  color:transparent;-webkit-text-stroke:2px var(--paper);
+  margin-top:-.12em;
+}
+.hero-line{
+  text-align:center;margin-top:clamp(20px,4vw,36px);
+  font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(26px,5vw,52px);line-height:2;font-weight:600;
+}
+.hero-line em{font-style:normal;color:var(--red)}
+.hero-roman{text-align:center;color:var(--grey);font-size:clamp(13px,1.8vw,16px);letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-top:2px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:clamp(26px,4vw,44px)}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;min-height:52px;
+  padding:14px 26px;border-radius:999px;border:2px solid var(--paper);
+  background:transparent;color:var(--paper);text-decoration:none;
+  font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase;
+  transition:transform .45s var(--ease),background .45s var(--ease),color .45s var(--ease),border-color .45s var(--ease);
+}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.solid{background:var(--red);border-color:var(--red)}
+.btn.solid:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.hero-note{text-align:center;margin-top:22px;color:var(--grey);font-size:13px;line-height:1.7}
+.hero-note .urdu{font-size:16px;color:var(--paper);line-height:2.1}
+
+/* scissors */
+.scissors{width:clamp(54px,8vw,84px);margin:0 auto}
+.scissors .blade-a{transform-origin:50px 52px;animation:snipA 1.1s var(--ease) infinite alternate}
+.scissors .blade-b{transform-origin:50px 52px;animation:snipB 1.1s var(--ease) infinite alternate}
+@keyframes snipA{from{transform:rotate(-13deg)}to{transform:rotate(4deg)}}
+@keyframes snipB{from{transform:rotate(13deg)}to{transform:rotate(-4deg)}}
+
+/* marquee */
+.marquee{border-top:1px solid #2A2A2E;border-bottom:1px solid #2A2A2E;overflow:hidden;padding:14px 0;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:0;animation:marq 26s linear infinite;will-change:transform}
+.marquee span{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(20px,3.4vw,36px);padding:0 22px;letter-spacing:.04em}
+.marquee span.r{color:var(--red)}
+.marquee span.u{font-family:"Noto Nastaliq Urdu",serif;text-transform:none;font-size:clamp(20px,3.2vw,34px);line-height:1.9}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- CHUNO ---------- */
+.chuno-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);margin-top:clamp(30px,5vw,56px);align-items:start}
+.style-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.style-card{
+  text-align:left;background:var(--panel);border:2px solid #26262A;border-radius:18px;
+  padding:20px 18px;color:var(--paper);min-height:118px;
+  transition:transform .5s var(--ease),border-color .5s var(--ease),background .5s var(--ease);
+}
+.style-card:hover{transform:translateY(-4px);border-color:var(--grey)}
+.style-card.active{border-color:var(--red);background:#1E1214;transform:translateY(-4px)}
+.style-card .sc-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:26px;line-height:1.9;color:var(--red)}
+.style-card .sc-name{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:21px;letter-spacing:.03em;margin-top:2px}
+.style-card .sc-meta{color:var(--grey);font-size:13px;font-weight:600;margin-top:8px;letter-spacing:.06em}
+.style-card .sc-meta b{color:var(--paper)}
+.preview{
+  position:sticky;top:24px;background:var(--paper);color:var(--ink);
+  border-radius:26px;padding:clamp(22px,3.4vw,40px);overflow:hidden;
+}
+.preview .pv-label{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--red)}
+.preview .pv-urdu{font-family:"Noto Nastaliq Urdu",serif;font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1.8;margin-top:-6px}
+.preview .pv-name{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(34px,4.6vw,58px);line-height:.95}
+.preview .pv-head{width:min(300px,72%);margin:8px auto 0}
+.preview .pv-row{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:14px;padding-top:14px}
+.preview .pv-price{font-family:"Anton",sans-serif;font-size:clamp(34px,4.4vw,52px)}
+.preview .pv-price small{font-size:.42em;color:var(--red);letter-spacing:.1em}
+.preview .pv-time{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:13px;color:#55555C;text-align:right}
+.pv-swap{animation:pvIn .55s var(--ease)}
+@keyframes pvIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* ---------- BANAO ---------- */
+.banao-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);margin-top:clamp(30px,5vw,56px);align-items:start}
+.svc-list{display:flex;flex-direction:column}
+.svc-row{
+  display:flex;align-items:center;gap:16px;padding:16px 4px;
+  border-bottom:1px solid #26262A;
+}
+.svc-row:first-child{border-top:1px solid #26262A}
+.svc-row .sv-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:24px;line-height:1.9;color:var(--red);min-width:86px}
+.svc-row .sv-name{font-weight:800;font-size:17px;letter-spacing:.02em}
+.svc-row .sv-meta{color:var(--grey);font-size:13px;font-weight:600;margin-top:2px}
+.svc-row .sv-add{
+  margin-left:auto;flex:none;width:52px;height:52px;border-radius:50%;
+  border:2px solid var(--paper);background:transparent;color:var(--paper);
+  font-size:26px;font-weight:400;line-height:1;
+  transition:transform .4s var(--ease),background .4s var(--ease),border-color .4s var(--ease);
+}
+.svc-row .sv-add:hover{background:var(--red);border-color:var(--red);transform:rotate(90deg) scale(1.06)}
+.svc-row .sv-add:active{transform:scale(.92)}
+.tray{
+  position:sticky;top:24px;background:var(--panel);border:2px solid #26262A;
+  border-radius:26px;padding:clamp(22px,3.4vw,36px);
+}
+.tray h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:28px;letter-spacing:.03em;display:flex;justify-content:space-between;align-items:baseline}
+.tray h3 .urdu{color:var(--red);font-size:26px;line-height:1.9;text-transform:none}
+.tray-empty{color:var(--grey);font-size:15px;line-height:1.7;padding:22px 0 6px}
+.tray-empty .urdu{color:var(--paper);font-size:19px;line-height:2.1}
+.tray-items{list-style:none;margin-top:8px}
+.tray-items li{
+  display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px dashed #333338;
+  animation:pvIn .45s var(--ease);
+}
+.tray-items .ti-name{font-weight:700}
+.tray-items .ti-meta{color:var(--grey);font-size:13px;font-weight:600;margin-left:auto;white-space:nowrap}
+.tray-items .ti-x{
+  flex:none;width:38px;height:38px;border-radius:50%;border:1.5px solid #3A3A40;
+  background:transparent;color:var(--paper);font-size:17px;line-height:1;
+  transition:background .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease);
+}
+.tray-items .ti-x:hover{background:var(--red);border-color:var(--red);transform:rotate(90deg)}
+.tray-total{margin-top:20px;border-top:2px solid var(--paper);padding-top:16px;display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.tray-total .tt-label{font-size:11px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--grey)}
+.tray-total .tt-price{font-family:"Anton",sans-serif;font-size:clamp(40px,5vw,60px);line-height:1}
+.tray-total .tt-price small{font-size:.4em;color:var(--red);letter-spacing:.08em}
+.tray-total .tt-time{font-weight:800;color:var(--grey);letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.bump{animation:bump .45s var(--ease)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.09)}100%{transform:scale(1)}}
+
+/* ---------- BOOK KARO ---------- */
+.book-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);margin-top:clamp(30px,5vw,56px);align-items:start}
+.field-label{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--grey);margin:26px 0 12px}
+.field-label:first-child{margin-top:0}
+.field-label .urdu{color:var(--red);font-size:17px;letter-spacing:0;text-transform:none;line-height:1.9}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  min-height:48px;padding:10px 18px;border-radius:999px;border:2px solid #333338;
+  background:transparent;color:var(--paper);font-weight:700;font-size:14px;
+  transition:transform .4s var(--ease),background .4s var(--ease),border-color .4s var(--ease),color .4s var(--ease);
+  text-align:center;line-height:1.3;
+}
+.chip small{display:block;font-size:11px;font-weight:600;color:var(--grey);letter-spacing:.08em;text-transform:uppercase}
+.chip:hover{border-color:var(--paper);transform:translateY(-2px)}
+.chip.active{background:var(--red);border-color:var(--red);color:var(--paper)}
+.chip.active small{color:var(--paper);opacity:.85}
+.text-input,.select-input{
+  width:100%;min-height:56px;background:var(--panel);border:2px solid #333338;border-radius:16px;
+  color:var(--paper);font-family:inherit;font-size:17px;font-weight:600;padding:14px 18px;
+  transition:border-color .4s var(--ease);
+}
+.text-input:focus,.select-input:focus{outline:none;border-color:var(--red)}
+.text-input::placeholder{color:#5C5C63}
+.slip{
+  position:sticky;top:24px;background:var(--paper);color:var(--ink);border-radius:8px;
+  padding:clamp(24px,3.4vw,38px);transform:rotate(-1.2deg);
+  box-shadow:0 30px 60px rgba(0,0,0,.55);
+}
+.slip::before,.slip::after{
+  content:"";position:absolute;left:0;right:0;height:12px;
+  background:radial-gradient(circle at 8px -2px,transparent 7px,var(--paper) 7.5px);
+  background-size:20px 12px;
+}
+.slip::before{top:-11px;transform:rotate(180deg)}
+.slip::after{bottom:-11px}
+.slip .sl-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px dashed #C9C9CE;padding-bottom:14px}
+.slip .sl-shop{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:26px}
+.slip .sl-shop .urdu{color:var(--red);font-size:24px;line-height:1.9;text-transform:none}
+.slip .sl-no{font-size:11px;font-weight:800;letter-spacing:.2em;color:#8A8A91;text-transform:uppercase;text-align:right}
+.slip-rows{margin-top:8px}
+.slip-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed #DDDDE1;font-size:15px}
+.slip-row dt{color:#8A8A91;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px;padding-top:3px}
+.slip-row dd{font-weight:800;text-align:right}
+.slip .sl-total{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px}
+.slip .sl-total .t-label{font-size:11px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#8A8A91}
+.slip .sl-total .t-price{font-family:"Anton",sans-serif;font-size:44px;line-height:1}
+.slip .sl-total .t-price small{font-size:.4em;color:var(--red)}
+.slip .sl-note{margin-top:14px;font-size:12.5px;line-height:1.65;color:#6A6A71}
+.slip .sl-note .urdu{font-size:15px;line-height:2;color:var(--ink)}
+.copy-btn{
+  margin-top:18px;width:100%;min-height:54px;border-radius:999px;border:2px solid var(--ink);
+  background:var(--ink);color:var(--paper);font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;
+  transition:transform .4s var(--ease),background .4s var(--ease);
+}
+.copy-btn:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
+.copy-btn:active{transform:scale(.98)}
+
+/* ---------- queue ---------- */
+.queue-wrap{margin-top:clamp(30px,5vw,52px)}
+.chairs{display:flex;flex-wrap:wrap;gap:clamp(6px,1.6vw,16px);justify-content:center;padding:clamp(20px,4vw,40px) 10px;background:var(--panel);border:2px solid #26262A;border-radius:26px}
+.chair{width:clamp(44px,8.4vw,84px);opacity:.22;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.chair.filled{opacity:1;transform:translateY(-4px)}
+.chair .c-body{fill:#3A3A40;transition:fill .5s var(--ease)}
+.chair.filled .c-body{fill:var(--red)}
+.chair .c-head{fill:#3A3A40;transition:fill .5s var(--ease)}
+.chair.filled .c-head{fill:var(--paper)}
+.queue-readout{text-align:center;margin-top:26px}
+.queue-readout .qr-big{font-family:"Anton",sans-serif;font-size:clamp(64px,13vw,150px);line-height:.95}
+.queue-readout .qr-big small{font-size:.32em;color:var(--red);letter-spacing:.06em}
+.queue-readout .qr-roman{color:var(--grey);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:14px;margin-top:8px}
+.queue-readout .qr-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(22px,3.6vw,32px);line-height:2.1;margin-top:2px}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;width:100%;height:56px;background:transparent;cursor:pointer;margin-top:8px;
+}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;background:#333338}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:40px;height:40px;border-radius:50%;
+  background:var(--red);border:4px solid var(--paper);margin-top:-17px;
+  transition:transform .3s var(--ease);
+}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.12)}
+input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:#333338}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--red);border:4px solid var(--paper)}
+.range-scale{display:flex;justify-content:space-between;color:var(--grey);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-top:-6px}
+
+/* ---------- before / after ---------- */
+.ba-wrap{margin-top:clamp(30px,5vw,52px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.ba-stage{
+  position:relative;border-radius:26px;overflow:hidden;border:2px solid #26262A;
+  background:var(--panel);aspect-ratio:4/4.4;touch-action:none;user-select:none;cursor:ew-resize;
+}
+.ba-layer{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center}
+.ba-layer svg{height:96%;width:auto}
+.ba-after{background:var(--paper);clip-path:inset(0 0 0 50%)}
+.ba-tag{
+  position:absolute;top:16px;z-index:3;font-size:11px;font-weight:800;letter-spacing:.26em;
+  text-transform:uppercase;padding:8px 14px;border-radius:999px;pointer-events:none;
+}
+.ba-tag.before{left:16px;background:var(--ink);color:var(--paper);border:1px solid #3A3A40}
+.ba-tag.after{right:16px;background:var(--red);color:var(--paper)}
+.ba-tag .urdu{font-size:15px;letter-spacing:0;line-height:1.9;text-transform:none}
+.ba-handle{
+  position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--red);z-index:4;
+  transform:translateX(-50%);pointer-events:none;
+}
+.ba-knob{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:58px;height:58px;border-radius:50%;background:var(--red);border:3px solid var(--paper);
+  display:flex;align-items:center;justify-content:center;gap:3px;
+}
+.ba-knob i{width:0;height:0;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.ba-knob i.l{border-right:9px solid var(--paper)}
+.ba-knob i.r{border-left:9px solid var(--paper)}
+.ba-side .ba-big{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(40px,6.4vw,84px);line-height:.98}
+.ba-side .ba-big span{color:var(--red)}
+.ba-side p{color:var(--grey);line-height:1.65;margin-top:16px;font-size:16px;max-width:44ch}
+.ba-side p .urdu{color:var(--paper);font-size:19px;line-height:2.1}
+
+/* ---------- price list ---------- */
+.prices{margin-top:clamp(30px,5vw,52px);columns:2;column-gap:clamp(36px,6vw,90px)}
+.price-row{
+  display:flex;align-items:baseline;gap:14px;padding:15px 0;break-inside:avoid;
+  border-bottom:1px solid #1E1E21;
+}
+.price-row .pr-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:24px;line-height:1.9;color:var(--red);min-width:92px}
+.price-row .pr-name{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(19px,2.4vw,27px);letter-spacing:.03em;white-space:nowrap}
+.price-row .pr-dots{flex:1;border-bottom:3px dotted #3A3A40;transform:translateY(-5px);min-width:24px}
+.price-row .pr-price{font-family:"Anton",sans-serif;font-size:clamp(21px,2.6vw,30px);white-space:nowrap}
+.price-row .pr-price small{font-size:.5em;color:var(--red);letter-spacing:.08em}
+.price-row .pr-time{color:var(--grey);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+
+/* ---------- dulha ---------- */
+.dulha{background:var(--paper);color:var(--ink);border-radius:clamp(24px,4vw,44px);margin:0 clamp(12px,3vw,40px);max-width:1360px}
+.dulha .kicker{color:#8A8A91}
+.dulha .kicker::after{background:#E2E2E6}
+.dulha .sec-sub{color:#55555C}
+.dulha .sec-sub .urdu{color:var(--ink)}
+.dulha-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);margin-top:clamp(30px,5vw,52px);align-items:start}
+.groom-toggles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.groom-card{
+  text-align:left;background:transparent;border:2.5px solid #DDDDE1;border-radius:18px;
+  padding:20px 18px;color:var(--ink);min-height:122px;position:relative;
+  transition:transform .5s var(--ease),border-color .5s var(--ease),background .5s var(--ease),color .5s var(--ease);
+}
+.groom-card:hover{transform:translateY(-4px);border-color:var(--ink)}
+.groom-card.on{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-4px)}
+.groom-card .g-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:25px;line-height:1.9;color:var(--red)}
+.groom-card .g-name{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:20px;letter-spacing:.03em}
+.groom-card .g-meta{font-size:13px;font-weight:700;color:#8A8A91;margin-top:8px;letter-spacing:.05em}
+.groom-card.on .g-meta{color:var(--grey)}
+.groom-card .g-check{
+  position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;
+  border:2px solid #C9C9CE;display:flex;align-items:center;justify-content:center;
+  transition:background .4s var(--ease),border-color .4s var(--ease),transform .4s var(--ease);
+}
+.groom-card .g-check svg{width:15px;height:15px;opacity:0;transform:scale(.4);transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.groom-card.on .g-check{background:var(--red);border-color:var(--red);transform:scale(1.1)}
+.groom-card.on .g-check svg{opacity:1;transform:scale(1)}
+.dulha-total{background:var(--ink);color:var(--paper);border-radius:26px;padding:clamp(24px,3.4vw,38px);position:sticky;top:24px}
+.dulha-total .dt-label{font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--grey)}
+.dulha-total .dt-sub{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;font-weight:700;color:var(--grey)}
+.dulha-total .dt-sub b{color:var(--paper);font-size:19px}
+.dulha-total .dt-off{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;font-weight:700;color:var(--grey)}
+.dulha-total .dt-off b{color:var(--red);font-size:19px}
+.dulha-total .dt-final{border-top:2px solid var(--paper);margin-top:18px;padding-top:16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.dulha-total .dt-price{font-family:"Anton",sans-serif;font-size:clamp(46px,6vw,72px);line-height:1}
+.dulha-total .dt-price small{font-size:.38em;color:var(--red)}
+.dulha-total .dt-badge{
+  background:var(--red);color:var(--paper);font-weight:800;font-size:13px;letter-spacing:.14em;
+  text-transform:uppercase;padding:9px 16px;border-radius:999px;
+  transition:transform .45s var(--ease),opacity .45s var(--ease);
+}
+.dulha-total .dt-hint{margin-top:16px;color:var(--grey);font-size:14px;line-height:1.65}
+.dulha-total .dt-hint .urdu{color:var(--paper);font-size:17px;line-height:2.1}
+
+/* ---------- visit / footer ---------- */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:clamp(30px,5vw,52px)}
+.visit-card{background:var(--panel);border:2px solid #26262A;border-radius:22px;padding:28px 24px;min-height:170px}
+.visit-card .v-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:30px;line-height:1.9;color:var(--red)}
+.visit-card .v-label{font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--grey);margin-top:4px}
+.visit-card .v-main{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(24px,3vw,34px);line-height:1.05;margin-top:12px}
+.visit-card .v-sub{color:var(--grey);font-size:14px;line-height:1.65;margin-top:8px}
+.visit-card .v-sub .urdu{color:var(--paper);font-size:16px;line-height:2}
+footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-width:1440px;margin:0 auto}
+.foot-big{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(44px,9vw,124px);line-height:.95;color:transparent;-webkit-text-stroke:1.5px #3A3A40}
+.foot-big .urdu{-webkit-text-stroke:0;color:var(--red);font-size:.66em;line-height:1.9;text-transform:none}
+.foot-row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;margin-top:26px;color:var(--grey);font-size:13px;line-height:1.7}
+.foot-row b{color:var(--paper)}
+
+/* ---------- sticky bar ---------- */
+.sticky-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  padding:12px clamp(14px,4vw,36px) calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:rgba(10,10,11,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid #2A2A2E;
+}
+.sticky-inner{max-width:1100px;margin:0 auto;display:flex;gap:10px;align-items:stretch}
+.sticky-btn{
+  flex:1;min-height:56px;border-radius:999px;border:2px solid var(--paper);
+  background:transparent;color:var(--paper);font-weight:800;font-size:14px;
+  letter-spacing:.1em;text-transform:uppercase;line-height:1.25;padding:8px 12px;
+  transition:transform .4s var(--ease),background .4s var(--ease),color .4s var(--ease);
+}
+.sticky-btn small{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--grey);text-transform:uppercase}
+.sticky-btn:hover{transform:translateY(-2px)}
+.sticky-btn:active{transform:scale(.98)}
+.sticky-btn.wa{background:var(--red);border-color:var(--red)}
+.sticky-btn.wa small{color:rgba(255,255,255,.85)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:104px;z-index:70;transform:translate(-50%,24px);
+  background:var(--paper);color:var(--ink);font-weight:700;font-size:14.5px;line-height:1.5;
+  padding:15px 22px;border-radius:16px;max-width:min(92vw,480px);text-align:center;
+  opacity:0;pointer-events:none;transition:opacity .5s var(--ease),transform .5s var(--ease);
+  box-shadow:0 24px 50px rgba(0,0,0,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast .urdu{font-size:17px;line-height:2}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .chuno-grid,.banao-grid,.book-grid,.dulha-grid,.ba-wrap{grid-template-columns:1fr}
+  .preview,.tray,.slip,.dulha-total{position:static}
+  .prices{columns:1}
+  .visit-grid{grid-template-columns:1fr}
+  .ba-side{order:2}
+}
+@media (max-width:520px){
+  .style-cards,.groom-toggles{grid-template-columns:1fr 1fr;gap:10px}
+  .style-card{min-height:108px;padding:16px 14px}
+  .style-card .sc-name{font-size:17px}
+  .svc-row .sv-urdu{min-width:64px;font-size:21px}
+  .price-row .pr-urdu{min-width:70px;font-size:21px}
+  .price-row .pr-time{display:none}
+  .hero-pole{width:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  .pole{animation:none}
+  .marquee-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 1. HERO ============ -->
+<header class="hero">
+  <div class="hero-pole left pole" aria-hidden="true"></div>
+  <div class="hero-pole right pole" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <p class="place"><b>Abbottabad</b> · ایبٹ آباد</p>
+      <span class="sample-tag">Concept preview by Bansol · Sample prices</span>
+    </div>
+
+    <svg class="scissors" viewBox="0 0 100 100" aria-hidden="true">
+      <g class="blade-a">
+        <path d="M50 52 L88 8 L92 14 L56 56 Z" fill="#FFFFFF"/>
+        <circle cx="34" cy="72" r="13" fill="none" stroke="#E63329" stroke-width="6"/>
+        <path d="M44 62 L52 54" stroke="#E63329" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <g class="blade-b">
+        <path d="M50 52 L12 8 L8 14 L44 56 Z" fill="#9A9AA0"/>
+        <circle cx="66" cy="72" r="13" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+        <path d="M56 62 L48 54" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <circle cx="50" cy="52" r="5" fill="#E63329"/>
+    </svg>
+
+    <h1 class="hero-urdu" dir="rtl" lang="ur">عتیق<span>۔</span></h1>
+    <p class="hero-latin" aria-hidden="true">Ateeq</p>
+    <p class="hero-line" dir="rtl" lang="ur">کرسی آپ کی، <em>اسٹائل ہمارا</em></p>
+    <p class="hero-roman">Kursi aapki · Style hamara · Hairdresser</p>
+
+    <div class="hero-cta">
+      <a class="btn solid" href="#chuno">Style chuno ↓</a>
+      <a class="btn" href="#book">Chair book karo</a>
+    </div>
+    <p class="hero-note">
+      <span class="urdu" dir="rtl" lang="ur">نمبر تصدیق کے لیے کال کریں</span><br>
+      Number abhi confirm nahi — call / WhatsApp buttons placeholder hain.
+    </p>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- ============ 2. CHUNO ============ -->
+<section id="chuno">
+  <p class="kicker"><b>01</b> Style picker</p>
+  <h2 class="sec-title">Chuno <span class="urdu" dir="rtl" lang="ur">چنو</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">اسٹائل چنو، کرسی تیار ہے۔</span><br>Tap a style — price aur time wahin dikhega. Sab rates sample hain.</p>
+
+  <div class="chuno-grid">
+    <div class="style-cards" id="styleCards" role="listbox" aria-label="Hairstyles"></div>
+
+    <div class="preview" id="previewCard" aria-live="polite">
+      <div class="pole" style="position:absolute;top:0;left:0;right:0;height:14px" aria-hidden="true"></div>
+      <div id="previewBody" style="margin-top:8px">
+        <p class="pv-label">Aap ka style · Your pick</p>
+        <p class="pv-urdu" id="pvUrdu" dir="rtl" lang="ur">اسکن فیڈ</p>
+        <p class="pv-name" id="pvName">Skin Fade</p>
+        <svg class="pv-head" viewBox="0 0 300 320" aria-hidden="true">
+          <path d="M118 268 h64 v26 c44 6 74 22 84 52 H34 c10-30 40-46 84-52 Z" fill="#0A0A0B"/>
+          <path d="M118 250 h64 v34 c-20 10-44 10-64 0 Z" fill="#C9C9CE"/>
+          <ellipse cx="72" cy="168" rx="15" ry="24" fill="#C9C9CE"/>
+          <ellipse cx="228" cy="168" rx="15" ry="24" fill="#C9C9CE"/>
+          <path d="M150 38 c52 0 78 34 78 92 c0 66-34 128-78 128 c-44 0-78-62-78-128 c0-58 26-92 78-92 Z" fill="#E8E8EB"/>
+          <path d="M104 148 q14-8 28 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M168 148 q14-8 28 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="118" cy="166" r="6" fill="#0A0A0B"/>
+          <circle cx="182" cy="166" r="6" fill="#0A0A0B"/>
+          <path d="M150 172 v26 q-8 8 2 10" stroke="#9A9AA0" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M128 232 q22 12 44 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <g id="hairVariants"></g>
+        </svg>
+        <div class="pv-row">
+          <p class="pv-price"><small>Rs</small> <span id="pvPrice">600</span></p>
+          <p class="pv-time"><span id="pvTime">30</span> minute<br>Sample rate</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. BANAO ============ -->
+<section id="banao">
+  <p class="kicker"><b>02</b> Build your cut</p>
+  <h2 class="sec-title">Banao <span class="urdu" dir="rtl" lang="ur">بناؤ</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">اپنا کٹ خود بناؤ۔</span><br>Plus dabao, tray mein daalo — total price aur time live chalega.</p>
+
+  <div class="banao-grid">
+    <div class="svc-list" id="svcList"></div>
+
+    <aside class="tray" aria-live="polite">
+      <h3>Tray <span class="urdu" dir="rtl" lang="ur">ٹرے</span></h3>
+      <p class="tray-empty" id="trayEmpty">
+        <span class="urdu" dir="rtl" lang="ur">ٹرے خالی ہے۔</span><br>
+        Kuch add karo — cut, daadhi, jo dil chahe.
+      </p>
+      <ul class="tray-items" id="trayItems"></ul>
+      <div class="tray-total">
+        <div>
+          <p class="tt-label">Total · Sample</p>
+          <p class="tt-price" id="trayPrice"><small>Rs</small> 0</p>
+        </div>
+        <p class="tt-time" id="trayTime">0 minute</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 4. BOOK KARO ============ -->
+<section id="book">
+  <p class="kicker"><b>03</b> Chair booking</p>
+  <h2 class="sec-title">Book Karo <span class="urdu" dir="rtl" lang="ur">بک کرو</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">دن چنو، وقت چنو، پرچی بناؤ۔</span><br>Booking slip yahin banti hai. Number confirm nahi, is liye WhatsApp send nahi — sirf slip, copy kar lo.</p>
+
+  <div class="book-grid">
+    <div>
+      <p class="field-label">Din · Day <span class="urdu" dir="rtl" lang="ur">دن</span></p>
+      <div class="chips" id="dayChips"></div>
+
+      <p class="field-label">Waqt · Time <span class="urdu" dir="rtl" lang="ur">وقت</span></p>
+      <div class="chips" id="timeChips"></div>
+
+      <p class="field-label"><label for="bookName">Naam · Name <span class="urdu" dir="rtl" lang="ur">نام</span></label></p>
+      <input class="text-input" id="bookName" type="text" placeholder="Apna naam likho — e.g. Ahmed" autocomplete="name" maxlength="40">
+
+      <p class="field-label"><label for="bookService">Service <span class="urdu" dir="rtl" lang="ur">سروس</span></label></p>
+      <select class="select-input" id="bookService"></select>
+    </div>
+
+    <aside class="slip" aria-live="polite">
+      <div class="sl-head">
+        <p class="sl-shop">Ateeq <span class="urdu" dir="rtl" lang="ur">عتیق</span></p>
+        <p class="sl-no">Booking slip<br>Concept preview</p>
+      </div>
+      <dl class="slip-rows">
+        <div class="slip-row"><dt>Naam</dt><dd id="slName">—</dd></div>
+        <div class="slip-row"><dt>Din</dt><dd id="slDay">—</dd></div>
+        <div class="slip-row"><dt>Waqt</dt><dd id="slTime">—</dd></div>
+        <div class="slip-row"><dt>Service</dt><dd id="slService">—</dd></div>
+        <div class="slip-row"><dt>Time lagega</dt><dd id="slMins">—</dd></div>
+      </dl>
+      <div class="sl-total">
+        <p class="t-label">Sample rate</p>
+        <p class="t-price"><small>Rs</small> <span id="slPrice">0</span></p>
+      </div>
+      <p class="sl-note">
+        <span class="urdu" dir="rtl" lang="ur">یہ صرف پرچی ہے، بکنگ کنفرم نہیں۔</span><br>
+        Slip only — asal booking ke liye number confirm hona baaki hai.
+      </p>
+      <button class="copy-btn" id="copySlip" type="button">Slip copy karo</button>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 5. QUEUE ============ -->
+<section id="queue">
+  <p class="kicker"><b>04</b> Wait estimator</p>
+  <h2 class="sec-title">Intezaar <span class="urdu" dir="rtl" lang="ur">انتظار</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">آگے کتنے بندے ہیں؟</span><br>Slider ghumao — har banda taqreeban 20 minute leta hai.</p>
+
+  <div class="queue-wrap reveal">
+    <div class="chairs" id="chairs" aria-hidden="true"></div>
+    <div class="queue-readout" aria-live="polite">
+      <p class="qr-big"><span id="waitMins">0</span><small> MIN</small></p>
+      <p class="qr-urdu" id="waitUrdu" dir="rtl" lang="ur">کرسی خالی ہے، آ جاؤ!</p>
+      <p class="qr-roman" id="waitRoman">Kursi khaali hai — seedha baitho</p>
+    </div>
+    <label class="field-label" for="queueSlider" style="display:block;text-align:center;margin-top:30px">
+      Aage bande · People ahead — <span id="peopleCount" style="color:var(--red)">0</span>
+    </label>
+    <input type="range" id="queueSlider" min="0" max="10" step="1" value="0" aria-label="People ahead in queue">
+    <div class="range-scale"><span>0 · Khaali</span><span>5</span><span>10 · Full rush</span></div>
+  </div>
+</section>
+
+<!-- ============ 6. BEFORE / AFTER ============ -->
+<section id="beforeafter">
+  <p class="kicker"><b>05</b> Transformation</p>
+  <h2 class="sec-title">Pehle / Baad <span class="urdu" dir="rtl" lang="ur">پہلے، بعد</span></h2>
+
+  <div class="ba-wrap">
+    <div class="ba-side reveal">
+      <p class="ba-big">Drag karo.<br><span>Farq dekho.</span></p>
+      <p>
+        <span class="urdu" dir="rtl" lang="ur">بکھرے بال سے شارپ فیڈ تک۔</span><br>
+        Handle pakad ke left-right ghumao. Yeh illustration hai, photo nahi — asal result kursi par milega.
+      </p>
+    </div>
+
+    <div class="ba-stage reveal" id="baStage" role="slider" aria-label="Before after comparison slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+      <div class="ba-layer" aria-hidden="true">
+        <svg viewBox="0 0 300 340">
+          <path d="M118 282 h64 v24 c44 6 74 20 84 48 H34 c10-28 40-42 84-48 Z" fill="#26262A"/>
+          <path d="M118 262 h64 v34 c-20 10-44 10-64 0 Z" fill="#8A8A91"/>
+          <ellipse cx="72" cy="176" rx="15" ry="24" fill="#8A8A91"/>
+          <ellipse cx="228" cy="176" rx="15" ry="24" fill="#8A8A91"/>
+          <path d="M150 52 c52 0 78 34 78 92 c0 66-34 126-78 126 c-44 0-78-60-78-126 c0-58 26-92 78-92 Z" fill="#B9B9BF"/>
+          <path d="M70 150 C58 84 84 30 118 44 L104 14 L138 38 L142 6 L166 36 L196 10 L196 42 L230 26 C244 66 238 118 230 152 C224 108 210 84 188 76 C150 62 96 74 82 108 C76 122 72 136 70 150 Z" fill="#3A3A40"/>
+          <path d="M92 206 C96 252 120 284 150 284 C180 284 204 252 208 206 C196 236 176 248 150 248 C124 248 104 236 92 206 Z" fill="#3A3A40" opacity=".85"/>
+          <path d="M104 158 q14 6 28 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M168 158 q14 6 28 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="118" cy="176" r="6" fill="#0A0A0B"/>
+          <circle cx="182" cy="176" r="6" fill="#0A0A0B"/>
+          <path d="M132 238 q18-8 36 0" stroke="#E8E8EB" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="ba-layer ba-after" id="baAfter" aria-hidden="true">
+        <svg viewBox="0 0 300 340">
+          <path d="M118 282 h64 v24 c44 6 74 20 84 48 H34 c10-28 40-42 84-48 Z" fill="#0A0A0B"/>
+          <path d="M118 262 h64 v34 c-20 10-44 10-64 0 Z" fill="#C9C9CE"/>
+          <ellipse cx="72" cy="176" rx="15" ry="24" fill="#C9C9CE"/>
+          <ellipse cx="228" cy="176" rx="15" ry="24" fill="#C9C9CE"/>
+          <path d="M150 52 c52 0 78 34 78 92 c0 66-34 126-78 126 c-44 0-78-60-78-126 c0-58 26-92 78-92 Z" fill="#E8E8EB"/>
+          <path d="M72 158 C70 84 104 44 150 44 C196 44 230 84 228 158 C222 118 206 96 150 96 C94 96 78 118 72 158 Z" fill="#0A0A0B"/>
+          <path d="M72 158 C78 118 94 96 150 96 C206 96 222 118 228 158 L228 138 C220 104 196 84 150 84 C104 84 80 104 72 138 Z" fill="#9A9AA0"/>
+          <path d="M84 104 C110 78 190 78 216 104" stroke="#E63329" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M94 200 C100 244 122 272 150 272 C178 272 200 244 206 200 C194 228 174 240 150 240 C126 240 106 228 94 200 Z" fill="#0A0A0B"/>
+          <path d="M104 152 q14-8 28 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M168 152 q14-8 28 0" stroke="#0A0A0B" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="118" cy="170" r="6" fill="#0A0A0B"/>
+          <circle cx="182" cy="170" r="6" fill="#0A0A0B"/>
+          <path d="M150 178 v24 q-8 8 2 10" stroke="#9A9AA0" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M130 234 q20 11 40 0" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="ba-tag before"><span class="urdu" dir="rtl" lang="ur">پہلے</span> · Pehle</span>
+      <span class="ba-tag after"><span class="urdu" dir="rtl" lang="ur">بعد</span> · Baad</span>
+      <div class="ba-handle" id="baHandle"><div class="ba-knob"><i class="l"></i><i class="r"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. PRICE LIST ============ -->
+<section id="prices">
+  <p class="kicker"><b>06</b> Price list</p>
+  <h2 class="sec-title">Narkh Nama <span class="urdu" dir="rtl" lang="ur">نرخ نامہ</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">سارے نرخ نمونے کے ہیں۔</span><br>Har rate sample hai — asal price dukaan par confirm hogi.</p>
+  <div class="prices reveal" id="priceList"></div>
+</section>
+
+<!-- ============ 8. DULHA ============ -->
+<section class="dulha" id="dulha">
+  <p class="kicker"><b>07</b> Groom package</p>
+  <h2 class="sec-title">Dulha <span class="urdu" dir="rtl" lang="ur">دولہا</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">شادی والا دن، مکمل تیاری۔</span><br>Chaaron cheezein on karo — bundle par seedha 20% off. Rates sample hain.</p>
+
+  <div class="dulha-grid">
+    <div class="groom-toggles" id="groomToggles"></div>
+
+    <aside class="dulha-total" aria-live="polite">
+      <p class="dt-label">Dulha bundle · Sample</p>
+      <div class="dt-sub"><span>Subtotal</span><b id="groomSub">Rs 0</b></div>
+      <div class="dt-off"><span>Bundle discount</span><b id="groomOff">− Rs 0</b></div>
+      <div class="dt-final">
+        <p class="dt-price" id="groomFinal"><small>Rs</small> 0</p>
+        <span class="dt-badge" id="groomBadge">0% OFF</span>
+      </div>
+      <p class="dt-hint" id="groomHint">
+        <span class="urdu" dir="rtl" lang="ur">چاروں آن کرو، بیس فیصد چھوٹ پاؤ۔</span><br>
+        2 cheezein = 5% · 3 = 10% · chaaron = 20% off.
+      </p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 9. VISIT ============ -->
+<section id="visit">
+  <p class="kicker"><b>08</b> Visit</p>
+  <h2 class="sec-title">Aa Jao <span class="urdu" dir="rtl" lang="ur">آ جاؤ</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">ایبٹ آباد — پتہ اور وقت تصدیق کے بعد۔</span><br>Address, timings aur number abhi verified nahi — kuch invent nahi kiya.</p>
+
+  <div class="visit-grid reveal">
+    <div class="visit-card">
+      <p class="v-urdu" dir="rtl" lang="ur">پتہ</p>
+      <p class="v-label">Location</p>
+      <p class="v-main">Abbottabad</p>
+      <p class="v-sub"><span class="urdu" dir="rtl" lang="ur">مکمل پتہ تصدیق کے لیے کال کریں۔</span><br>Full address — call to confirm.</p>
+    </div>
+    <div class="visit-card">
+      <p class="v-urdu" dir="rtl" lang="ur">وقت</p>
+      <p class="v-label">Timings</p>
+      <p class="v-main">Call to confirm</p>
+      <p class="v-sub"><span class="urdu" dir="rtl" lang="ur">کھلنے کا وقت تصدیق کے بعد۔</span><br>Opening hours not verified yet.</p>
+    </div>
+    <div class="visit-card">
+      <p class="v-urdu" dir="rtl" lang="ur">نمبر</p>
+      <p class="v-label">Phone / WhatsApp</p>
+      <p class="v-main">Placeholder</p>
+      <p class="v-sub"><span class="urdu" dir="rtl" lang="ur">نمبر تصدیق کے لیے کال کریں۔</span><br>Neeche wale buttons abhi placeholder hain.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="foot-big">Ateeq <span class="urdu" dir="rtl" lang="ur">عتیق ہیئر ڈریسر</span></p>
+  <div class="foot-row">
+    <p><b>Concept preview by Bansol</b> · Sample prices throughout.<br>Phone, address aur timings verified nahi — call to confirm.</p>
+    <p>Abbottabad · <span class="urdu" dir="rtl" lang="ur" style="font-size:16px;line-height:2">کرسی آپ کی، اسٹائل ہمارا</span></p>
+  </div>
+</footer>
+
+<!-- sticky call / whatsapp placeholders -->
+<div class="sticky-bar">
+  <div class="sticky-inner">
+    <button class="sticky-btn" id="callBtn" type="button">Call karo<small>Placeholder · Number confirm karna hai</small></button>
+    <button class="sticky-btn wa" id="waBtn" type="button">WhatsApp<small>Placeholder · Number confirm karna hai</small></button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var RED = "#E63329", INK = "#0A0A0B", GREY = "#9A9AA0";
+
+  /* ---------- data (all SAMPLE) ---------- */
+  var SERVICES = [
+    { id:"fade",    name:"Skin Fade",   urdu:"اسکن فیڈ",   price:600,  mins:30 },
+    { id:"taper",   name:"Taper",       urdu:"ٹیپر",       price:500,  mins:25 },
+    { id:"classic", name:"Classic Cut", urdu:"کلاسک کٹ",   price:400,  mins:20 },
+    { id:"beard",   name:"Beard Trim",  urdu:"داڑھی",      price:300,  mins:15 },
+    { id:"shave",   name:"Shave",       urdu:"شیو",        price:250,  mins:15 },
+    { id:"colour",  name:"Hair Colour", urdu:"رنگ",        price:1500, mins:60 },
+    { id:"facial",  name:"Facial",      urdu:"فیشل",       price:1000, mins:40 },
+    { id:"massage", name:"Head Massage",urdu:"مالش",       price:500,  mins:20 }
+  ];
+  function byId(id){ for(var i=0;i<SERVICES.length;i++) if(SERVICES[i].id===id) return SERVICES[i]; return null; }
+  function fmt(n){ return n.toLocaleString("en-PK"); }
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById("toast"), toastTimer = null;
+  function toast(html){
+    toastEl.innerHTML = html;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 3400);
+  }
+
+  /* ---------- marquee ---------- */
+  var words = ["Skin Fade","اسکن فیڈ","Taper","ٹیپر","Classic Cut","کلاسک کٹ","Beard Trim","داڑھی","Shave","شیو","Hair Colour","رنگ","Dulha Package","دولہا پیکیج"];
+  var track = document.getElementById("marqueeTrack"), mHtml = "";
+  for(var r=0;r<2;r++){
+    for(var w=0;w<words.length;w++){
+      var isUrdu = /[؀-ۿ]/.test(words[w]);
+      mHtml += '<span class="' + (isUrdu ? "u" : (w%4===0 ? "r" : "")) + '"' + (isUrdu ? ' dir="rtl" lang="ur"' : "") + ">" + words[w] + '</span><span class="r">·</span>';
+    }
+  }
+  track.innerHTML = mHtml;
+
+  /* ---------- hair variants for preview ---------- */
+  var HAIR = {
+    fade:
+      '<path d="M72 150 C70 78 104 40 150 40 C196 40 230 78 228 150 C222 112 206 92 150 92 C94 92 78 112 72 150 Z" fill="'+INK+'"/>' +
+      '<path d="M72 150 C78 112 94 92 150 92 C206 92 222 112 228 150 L228 132 C220 100 196 80 150 80 C104 80 80 100 72 132 Z" fill="'+GREY+'"/>' +
+      '<path d="M86 96 C112 70 188 70 214 96" stroke="'+RED+'" stroke-width="5" fill="none" stroke-linecap="round"/>',
+    taper:
+      '<path d="M70 162 C66 76 102 36 150 36 C198 36 234 76 230 162 C226 116 210 88 150 88 C90 88 74 116 70 162 Z" fill="'+INK+'"/>' +
+      '<path d="M70 162 C74 116 90 88 150 88 C210 88 226 116 230 162 L230 146 C224 108 202 78 150 78 C98 78 76 108 70 146 Z" fill="#55555C"/>',
+    classic:
+      '<path d="M68 158 C62 70 104 32 156 34 C206 36 236 78 232 158 C228 104 200 82 150 84 C104 86 76 106 68 158 Z" fill="'+INK+'"/>' +
+      '<path d="M84 92 C120 62 196 58 224 92" stroke="#55555C" stroke-width="7" fill="none" stroke-linecap="round"/>' +
+      '<path d="M92 76 C128 50 192 48 216 74" stroke="'+RED+'" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    beard:
+      '<path d="M72 146 C72 80 106 44 150 44 C194 44 228 80 228 146 C220 108 200 90 150 90 C100 90 80 108 72 146 Z" fill="'+INK+'"/>' +
+      '<path d="M90 196 C96 246 120 278 150 278 C180 278 204 246 210 196 C198 228 176 242 150 242 C124 242 102 228 90 196 Z" fill="'+INK+'"/>' +
+      '<path d="M104 232 q46 26 92 0" stroke="'+RED+'" stroke-width="5" fill="none" stroke-linecap="round"/>',
+    shave:
+      '<path d="M74 140 C76 82 108 48 150 48 C192 48 224 82 226 140 C216 104 196 88 150 88 C104 88 84 104 74 140 Z" fill="'+GREY+'"/>' +
+      '<g transform="rotate(28 226 216)"><rect x="206" y="196" width="44" height="14" rx="4" fill="'+RED+'"/><rect x="222" y="210" width="12" height="52" rx="6" fill="'+INK+'"/></g>' +
+      '<path d="M96 214 C110 240 190 240 204 214" stroke="'+GREY+'" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 9"/>',
+    colour:
+      '<path d="M68 156 C62 68 102 30 150 30 C198 30 238 68 232 156 C226 104 204 82 150 82 C96 82 74 104 68 156 Z" fill="'+RED+'"/>' +
+      '<path d="M86 88 C116 56 184 56 214 88" stroke="'+INK+'" stroke-width="6" fill="none" stroke-linecap="round"/>'
+  };
+
+  /* ---------- 2. CHUNO ---------- */
+  var styleIds = ["fade","taper","classic","beard","shave","colour"];
+  var cardsEl = document.getElementById("styleCards");
+  var selectedStyle = "fade";
+  styleIds.forEach(function(id){
+    var s = byId(id);
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "style-card" + (id === selectedStyle ? " active" : "");
+    b.setAttribute("role","option");
+    b.setAttribute("aria-selected", id === selectedStyle ? "true" : "false");
+    b.dataset.id = id;
+    b.innerHTML =
+      '<p class="sc-urdu" dir="rtl" lang="ur">' + s.urdu + "</p>" +
+      '<p class="sc-name">' + s.name + "</p>" +
+      '<p class="sc-meta"><b>Rs ' + fmt(s.price) + "</b> sample · " + s.mins + " min</p>";
+    b.addEventListener("click", function(){ selectStyle(id); });
+    cardsEl.appendChild(b);
+  });
+
+  function selectStyle(id){
+    selectedStyle = id;
+    var s = byId(id);
+    var cards = cardsEl.querySelectorAll(".style-card");
+    cards.forEach(function(c){
+      var on = c.dataset.id === id;
+      c.classList.toggle("active", on);
+      c.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    document.getElementById("pvUrdu").textContent = s.urdu;
+    document.getElementById("pvName").textContent = s.name;
+    document.getElementById("pvPrice").textContent = fmt(s.price);
+    document.getElementById("pvTime").textContent = s.mins;
+    document.getElementById("hairVariants").innerHTML = HAIR[id] || "";
+    var body = document.getElementById("previewBody");
+    body.classList.remove("pv-swap");
+    void body.offsetWidth;
+    body.classList.add("pv-swap");
+    var sel = document.getElementById("bookService");
+    if(sel && sel.value !== id){ sel.value = id; updateSlip(); }
+  }
+  document.getElementById("hairVariants").innerHTML = HAIR.fade;
+
+  /* ---------- 3. BANAO tray ---------- */
+  var svcList = document.getElementById("svcList");
+  SERVICES.forEach(function(s){
+    var row = document.createElement("div");
+    row.className = "svc-row";
+    row.innerHTML =
+      '<p class="sv-urdu" dir="rtl" lang="ur">' + s.urdu + "</p>" +
+      '<div><p class="sv-name">' + s.name + "</p>" +
+      '<p class="sv-meta">Rs ' + fmt(s.price) + " sample · " + s.mins + " min</p></div>" +
+      '<button type="button" class="sv-add" aria-label="Add ' + s.name + ' to tray">+</button>';
+    row.querySelector(".sv-add").addEventListener("click", function(){ addToTray(s.id); });
+    svcList.appendChild(row);
+  });
+
+  var tray = [];
+  var trayItemsEl = document.getElementById("trayItems");
+  var trayEmptyEl = document.getElementById("trayEmpty");
+  var trayPriceEl = document.getElementById("trayPrice");
+  var trayTimeEl = document.getElementById("trayTime");
+
+  function renderTray(bumpIt){
+    trayItemsEl.innerHTML = "";
+    var total = 0, mins = 0;
+    tray.forEach(function(id, idx){
+      var s = byId(id);
+      total += s.price; mins += s.mins;
+      var li = document.createElement("li");
+      li.innerHTML =
+        '<span class="ti-name">' + s.name + '</span>' +
+        '<span class="ti-meta">Rs ' + fmt(s.price) + " · " + s.mins + " min</span>" +
+        '<button type="button" class="ti-x" aria-label="Remove ' + s.name + '">×</button>';
+      li.querySelector(".ti-x").addEventListener("click", function(){
+        tray.splice(idx, 1);
+        renderTray(true);
+      });
+      trayItemsEl.appendChild(li);
+    });
+    trayEmptyEl.style.display = tray.length ? "none" : "block";
+    trayPriceEl.innerHTML = "<small>Rs</small> " + fmt(total);
+    trayTimeEl.textContent = mins + " minute" + (tray.length ? " · " + tray.length + (tray.length === 1 ? " cheez" : " cheezein") : "");
+    if(bumpIt){
+      trayPriceEl.classList.remove("bump");
+      void trayPriceEl.offsetWidth;
+      trayPriceEl.classList.add("bump");
+    }
+  }
+  function addToTray(id){
+    tray.push(id);
+    renderTray(true);
+  }
+  renderTray(false);
+
+  /* ---------- 4. BOOK KARO ---------- */
+  var DAY_NAMES = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var DAY_URDU  = ["اتوار","پیر","منگل","بدھ","جمعرات","جمعہ","ہفتہ"];
+  var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var days = [];
+  var today = new Date();
+  for(var d=0; d<7; d++){
+    var dt = new Date(today.getFullYear(), today.getMonth(), today.getDate() + d);
+    days.push({
+      label: d === 0 ? "Aaj" : (d === 1 ? "Kal" : DAY_NAMES[dt.getDay()]),
+      urdu: DAY_URDU[dt.getDay()],
+      date: dt.getDate() + " " + MONTHS[dt.getMonth()],
+      full: (d === 0 ? "Aaj" : d === 1 ? "Kal" : DAY_NAMES[dt.getDay()]) + " · " + dt.getDate() + " " + MONTHS[dt.getMonth()] + " " + dt.getFullYear()
+    });
+  }
+  var TIMES = ["10:00 AM","11:00 AM","12:00 PM","1:00 PM","2:00 PM","3:00 PM","4:00 PM","5:00 PM","6:00 PM","7:00 PM","8:00 PM","9:00 PM"];
+  var book = { day: 0, time: "5:00 PM" };
+
+  var dayChips = document.getElementById("dayChips");
+  days.forEach(function(day, i){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (i === book.day ? " active" : "");
+    b.innerHTML = day.label + "<small>" + day.date + " · " + day.urdu + "</small>";
+    b.addEventListener("click", function(){
+      book.day = i;
+      dayChips.querySelectorAll(".chip").forEach(function(c, j){ c.classList.toggle("active", j === i); });
+      updateSlip();
+    });
+    dayChips.appendChild(b);
+  });
+
+  var timeChips = document.getElementById("timeChips");
+  TIMES.forEach(function(t){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (t === book.time ? " active" : "");
+    b.textContent = t;
+    b.addEventListener("click", function(){
+      book.time = t;
+      timeChips.querySelectorAll(".chip").forEach(function(c){ c.classList.toggle("active", c.textContent === t); });
+      updateSlip();
+    });
+    timeChips.appendChild(b);
+  });
+
+  var bookService = document.getElementById("bookService");
+  SERVICES.forEach(function(s){
+    var o = document.createElement("option");
+    o.value = s.id;
+    o.textContent = s.name + " — Rs " + fmt(s.price) + " sample · " + s.mins + " min";
+    bookService.appendChild(o);
+  });
+  bookService.value = selectedStyle;
+
+  var bookName = document.getElementById("bookName");
+  bookName.addEventListener("input", updateSlip);
+  bookService.addEventListener("change", updateSlip);
+
+  function slipText(){
+    var s = byId(bookService.value);
+    var name = bookName.value.trim() || "—";
+    return "ATEEQ HAIRDRESSER — Booking Slip (Concept preview)\n" +
+      "Naam: " + name + "\n" +
+      "Din: " + days[book.day].full + "\n" +
+      "Waqt: " + book.time + "\n" +
+      "Service: " + s.name + " (" + s.mins + " min)\n" +
+      "Sample rate: Rs " + fmt(s.price) + "\n" +
+      "Note: Slip only — booking confirm nahi, number confirm hona baaki hai.";
+  }
+  function updateSlip(){
+    var s = byId(bookService.value);
+    document.getElementById("slName").textContent = bookName.value.trim() || "—";
+    document.getElementById("slDay").textContent = days[book.day].full;
+    document.getElementById("slTime").textContent = book.time;
+    document.getElementById("slService").textContent = s.name;
+    document.getElementById("slMins").textContent = s.mins + " minute";
+    document.getElementById("slPrice").textContent = fmt(s.price);
+  }
+  updateSlip();
+
+  document.getElementById("copySlip").addEventListener("click", function(){
+    var text = slipText();
+    function done(){
+      toast('<span class="urdu" dir="rtl" lang="ur">پرچی کاپی ہو گئی!</span><br>Slip copy ho gayi — jahan chaho paste kar do.');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  });
+  function fallbackCopy(text, done){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); }
+    catch(e){ toast("Copy nahi hua — slip ka screenshot le lo."); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 5. queue ---------- */
+  var chairsEl = document.getElementById("chairs");
+  var chairSvg =
+    '<svg class="chair" viewBox="0 0 80 100" aria-hidden="true">' +
+      '<circle class="c-head" cx="40" cy="16" r="11"/>' +
+      '<path class="c-body" d="M18 34 h44 v10 h-44 Z"/>' +
+      '<path class="c-body" d="M14 44 h8 v30 h-8 Z M58 44 h8 v30 h-8 Z"/>' +
+      '<rect class="c-body" x="12" y="70" width="56" height="9" rx="4"/>' +
+      '<rect class="c-body" x="36" y="79" width="8" height="12"/>' +
+      '<path class="c-body" d="M16 96 h48 l-6-6 H22 Z"/>' +
+    "</svg>";
+  var chairsHtml = "";
+  for(var c=0;c<10;c++) chairsHtml += chairSvg;
+  chairsEl.innerHTML = chairsHtml;
+  var chairEls = chairsEl.querySelectorAll(".chair");
+
+  var slider = document.getElementById("queueSlider");
+  function updateQueue(){
+    var people = parseInt(slider.value, 10);
+    var wait = people * 20;
+    document.getElementById("peopleCount").textContent = people;
+    document.getElementById("waitMins").textContent = wait;
+    chairEls.forEach(function(ch, i){ ch.classList.toggle("filled", i < people); });
+    var urdu, roman;
+    if(people === 0){ urdu = "کرسی خالی ہے، آ جاؤ!"; roman = "Kursi khaali hai — seedha baitho"; }
+    else if(people <= 2){ urdu = "بس تھوڑا سا انتظار۔"; roman = people + (people===1?" banda":" bande") + " aage — chai pi lo, number aa jayega"; }
+    else if(people <= 5){ urdu = "رش ہے، صبر کرو۔"; roman = people + " bande aage — taqreeban " + wait + " minute"; }
+    else { urdu = "فل رش! کل آ جانا۔"; roman = people + " bande aage — kal ka time book kar lo"; }
+    document.getElementById("waitUrdu").textContent = urdu;
+    document.getElementById("waitRoman").textContent = roman;
+  }
+  slider.addEventListener("input", updateQueue);
+  updateQueue();
+
+  /* ---------- 6. before / after ---------- */
+  var stage = document.getElementById("baStage");
+  var after = document.getElementById("baAfter");
+  var handle = document.getElementById("baHandle");
+  function setBA(pct){
+    pct = Math.max(2, Math.min(98, pct));
+    after.style.clipPath = "inset(0 0 0 " + pct + "%)";
+    handle.style.left = pct + "%";
+    stage.setAttribute("aria-valuenow", Math.round(pct));
+  }
+  function baFromEvent(e){
+    var rect = stage.getBoundingClientRect();
+    var x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+    setBA((x / rect.width) * 100);
+  }
+  var dragging = false;
+  stage.addEventListener("pointerdown", function(e){
+    dragging = true;
+    stage.setPointerCapture(e.pointerId);
+    baFromEvent(e);
+  });
+  stage.addEventListener("pointermove", function(e){ if(dragging) baFromEvent(e); });
+  stage.addEventListener("pointerup", function(){ dragging = false; });
+  stage.addEventListener("pointercancel", function(){ dragging = false; });
+  stage.addEventListener("keydown", function(e){
+    var now = parseInt(stage.getAttribute("aria-valuenow"), 10) || 50;
+    if(e.key === "ArrowLeft"){ setBA(now - 5); e.preventDefault(); }
+    if(e.key === "ArrowRight"){ setBA(now + 5); e.preventDefault(); }
+  });
+  setBA(50);
+
+  /* ---------- 7. price list ---------- */
+  var priceList = document.getElementById("priceList");
+  SERVICES.forEach(function(s){
+    var row = document.createElement("div");
+    row.className = "price-row";
+    row.innerHTML =
+      '<span class="pr-urdu" dir="rtl" lang="ur">' + s.urdu + "</span>" +
+      '<span class="pr-name">' + s.name + "</span>" +
+      '<span class="pr-dots"></span>' +
+      '<span class="pr-time">' + s.mins + " min</span>" +
+      '<span class="pr-price"><small>Rs</small> ' + fmt(s.price) + "</span>";
+    priceList.appendChild(row);
+  });
+
+  /* ---------- 8. dulha package ---------- */
+  var GROOM = [
+    { id:"classic", label:"Cut" },
+    { id:"beard",   label:"Beard" },
+    { id:"facial",  label:"Facial" },
+    { id:"massage", label:"Massage" }
+  ];
+  var groomOn = { classic:true, beard:true, facial:false, massage:false };
+  var groomEl = document.getElementById("groomToggles");
+  GROOM.forEach(function(g){
+    var s = byId(g.id);
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "groom-card" + (groomOn[g.id] ? " on" : "");
+    b.setAttribute("aria-pressed", groomOn[g.id] ? "true" : "false");
+    b.dataset.id = g.id;
+    b.innerHTML =
+      '<span class="g-check"><svg viewBox="0 0 16 16"><path d="M2.5 8.5 L6 12 L13.5 3.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+      '<p class="g-urdu" dir="rtl" lang="ur">' + s.urdu + "</p>" +
+      '<p class="g-name">' + g.label + "</p>" +
+      '<p class="g-meta">Rs ' + fmt(s.price) + " sample · " + s.mins + " min</p>";
+    b.addEventListener("click", function(){
+      groomOn[g.id] = !groomOn[g.id];
+      b.classList.toggle("on", groomOn[g.id]);
+      b.setAttribute("aria-pressed", groomOn[g.id] ? "true" : "false");
+      updateGroom(true);
+    });
+    groomEl.appendChild(b);
+  });
+
+  function updateGroom(bumpIt){
+    var count = 0, sub = 0;
+    GROOM.forEach(function(g){ if(groomOn[g.id]){ count++; sub += byId(g.id).price; } });
+    var pct = count === 4 ? 20 : count === 3 ? 10 : count === 2 ? 5 : 0;
+    var off = Math.round(sub * pct / 100);
+    document.getElementById("groomSub").textContent = "Rs " + fmt(sub);
+    document.getElementById("groomOff").textContent = "− Rs " + fmt(off);
+    var finalEl = document.getElementById("groomFinal");
+    finalEl.innerHTML = "<small>Rs</small> " + fmt(sub - off);
+    var badge = document.getElementById("groomBadge");
+    badge.textContent = pct + "% OFF";
+    badge.style.opacity = pct ? "1" : ".35";
+    var hint = document.getElementById("groomHint");
+    if(count === 4){
+      hint.innerHTML = '<span class="urdu" dir="rtl" lang="ur">مکمل دولہا تیار — بیس فیصد چھوٹ لگ گئی!</span><br>Chaaron on — full 20% off lag gaya. Sample rate hai.';
+    } else if(count === 0){
+      hint.innerHTML = '<span class="urdu" dir="rtl" lang="ur">کچھ آن کرو، تیاری شروع کرو۔</span><br>Kuch on karo — 2 cheezein 5%, 3 cheezein 10%, chaaron 20% off.';
+    } else {
+      hint.innerHTML = '<span class="urdu" dir="rtl" lang="ur">اور آن کرو، چھوٹ بڑھاؤ۔</span><br>' + (4 - count) + " aur on karo — discount " + (count === 3 ? "20%" : count === 2 ? "10%" : "5%") + " ho jayega.";
+    }
+    if(bumpIt){
+      finalEl.classList.remove("bump");
+      void finalEl.offsetWidth;
+      finalEl.classList.add("bump");
+    }
+  }
+  updateGroom(false);
+
+  /* ---------- sticky placeholders ---------- */
+  function placeholderToast(kind){
+    toast('<span class="urdu" dir="rtl" lang="ur">نمبر تصدیق کے لیے کال کریں</span><br>' +
+      kind + " button placeholder hai — Ateeq ka asal number abhi verified nahi. Number milte hi yahan lag jayega.");
+  }
+  document.getElementById("callBtn").addEventListener("click", function(){ placeholderToast("Call"); });
+  document.getElementById("waBtn").addEventListener("click", function(){ placeholderToast("WhatsApp"); });
+
+  /* ---------- reveal on scroll ---------- */
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduceMotion || !("IntersectionObserver" in window)){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
