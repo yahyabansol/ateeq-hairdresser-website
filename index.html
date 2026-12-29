@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="en-PK">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -445,6 +445,33 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
   .pole{animation:none}
   .marquee-track{animation:none}
 }
+
+.cut-poster{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3%;padding-bottom:54px}
+.cut-art{order:2;width:100%;height:auto;mix-blend-mode:screen}
+.hero-inner{max-width:1440px;width:100%;margin:auto}
+.hero-top{margin-bottom:24px}
+.hero-urdu{font-size:clamp(82px,11vw,175px);margin:0}
+.hero-latin{font-size:clamp(72px,10vw,155px);margin-top:0}
+.hero-line{font-size:clamp(21px,3vw,40px);margin-top:20px}
+.hero-roman{font-size:12px}
+.hero-cta{margin-top:20px}
+.hero-cta .btn{padding:12px 16px;letter-spacing:.05em}
+.hero-note .urdu{display:none}
+.hero-note br{display:none}
+#savePlan{background:#18181b;color:white}
+#book,#prices{scroll-margin-top:12px}
+@media(max-width:820px){
+ .cut-poster{display:flex;flex-direction:column;gap:0}
+ .hero{padding:22px 26px 96px;min-height:0}
+ .hero-inner{padding:0}
+ .hero-top{justify-content:center;margin-bottom:8px}
+ .cut-art{order:0;width:min(62vw,285px)}
+ .hero-urdu{font-size:72px}
+ .hero-latin{font-size:64px}
+ .hero-line{margin-top:8px}
+ .hero-cta .btn{font-size:12px;padding:10px 13px;min-height:46px}
+ .cut-poster{padding-bottom:0}
+}
 </style>
 </head>
 <body>
@@ -459,20 +486,9 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
       <span class="sample-tag">Concept preview by Bansol · Sample prices</span>
     </div>
 
-    <svg class="scissors" viewBox="0 0 100 100" aria-hidden="true">
-      <g class="blade-a">
-        <path d="M50 52 L88 8 L92 14 L56 56 Z" fill="#FFFFFF"/>
-        <circle cx="34" cy="72" r="13" fill="none" stroke="#E63329" stroke-width="6"/>
-        <path d="M44 62 L52 54" stroke="#E63329" stroke-width="6" stroke-linecap="round"/>
-      </g>
-      <g class="blade-b">
-        <path d="M50 52 L12 8 L8 14 L44 56 Z" fill="#9A9AA0"/>
-        <circle cx="66" cy="72" r="13" fill="none" stroke="#FFFFFF" stroke-width="6"/>
-        <path d="M56 62 L48 54" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
-      </g>
-      <circle cx="50" cy="52" r="5" fill="#E63329"/>
-    </svg>
-
+    <div class="cut-poster">
+    <img class="cut-art" src="/barber.webp" width="1254" height="1254" alt="Engraved profile of a swept-back cut with a low fade">
+    <div>
     <h1 class="hero-urdu" dir="rtl" lang="ur">عتیق<span>۔</span></h1>
     <p class="hero-latin" aria-hidden="true">Ateeq</p>
     <p class="hero-line" dir="rtl" lang="ur">کرسی آپ کی، <em>اسٹائل ہمارا</em></p>
@@ -480,12 +496,13 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
 
     <div class="hero-cta">
       <a class="btn solid" href="#chuno">Style chuno ↓</a>
-      <a class="btn" href="#book">Chair book karo</a>
+      <a class="btn" href="#book">Slip banao</a>
     </div>
     <p class="hero-note">
-      <span class="urdu" dir="rtl" lang="ur">نمبر تصدیق کے لیے کال کریں</span><br>
-      Number abhi confirm nahi — call / WhatsApp buttons placeholder hain.
+      <span class="urdu" dir="rtl" lang="ur">اپنی پسند کا اسٹائل چنیں</span><br>
+      Sample rates · Online booking band hai.
     </p>
+    </div></div>
   </div>
 </header>
 
@@ -560,9 +577,9 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
 
 <!-- ============ 4. BOOK KARO ============ -->
 <section id="book">
-  <p class="kicker"><b>03</b> Chair booking</p>
-  <h2 class="sec-title">Book Karo <span class="urdu" dir="rtl" lang="ur">بک کرو</span></h2>
-  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">دن چنو، وقت چنو، پرچی بناؤ۔</span><br>Booking slip yahin banti hai. Number confirm nahi, is liye WhatsApp send nahi — sirf slip, copy kar lo.</p>
+  <p class="kicker"><b>03</b> Plan a visit</p>
+  <h2 class="sec-title">Slip Banao <span class="urdu" dir="rtl" lang="ur">پرچی بناؤ</span></h2>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">دن چنو، وقت چنو، پرچی بناؤ۔</span><br>Apni pasand ka waqt aur service likho. Slip save karo aur barber ko dikhao.</p>
 
   <div class="book-grid">
     <div>
@@ -582,7 +599,7 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
     <aside class="slip" aria-live="polite">
       <div class="sl-head">
         <p class="sl-shop">Ateeq <span class="urdu" dir="rtl" lang="ur">عتیق</span></p>
-        <p class="sl-no">Booking slip<br>Concept preview</p>
+        <p class="sl-no">Visit plan<br>Sample rates</p>
       </div>
       <dl class="slip-rows">
         <div class="slip-row"><dt>Naam</dt><dd id="slName">—</dd></div>
@@ -597,8 +614,9 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
       </div>
       <p class="sl-note">
         <span class="urdu" dir="rtl" lang="ur">یہ صرف پرچی ہے، بکنگ کنفرم نہیں۔</span><br>
-        Slip only — asal booking ke liye number confirm hona baaki hai.
+        Yeh sirf plan hai. Booking confirm nahi hui.
       </p>
+      <button class="copy-btn" id="savePlan" type="button">Save slip ↓</button>
       <button class="copy-btn" id="copySlip" type="button">Slip copy karo</button>
     </aside>
   </div>
@@ -719,43 +737,22 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
 <section id="visit">
   <p class="kicker"><b>08</b> Visit</p>
   <h2 class="sec-title">Aa Jao <span class="urdu" dir="rtl" lang="ur">آ جاؤ</span></h2>
-  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">ایبٹ آباد — پتہ اور وقت تصدیق کے بعد۔</span><br>Address, timings aur number abhi verified nahi — kuch invent nahi kiya.</p>
-
-  <div class="visit-grid reveal">
-    <div class="visit-card">
-      <p class="v-urdu" dir="rtl" lang="ur">پتہ</p>
-      <p class="v-label">Location</p>
-      <p class="v-main">Abbottabad</p>
-      <p class="v-sub"><span class="urdu" dir="rtl" lang="ur">مکمل پتہ تصدیق کے لیے کال کریں۔</span><br>Full address — call to confirm.</p>
-    </div>
-    <div class="visit-card">
-      <p class="v-urdu" dir="rtl" lang="ur">وقت</p>
-      <p class="v-label">Timings</p>
-      <p class="v-main">Call to confirm</p>
-      <p class="v-sub"><span class="urdu" dir="rtl" lang="ur">کھلنے کا وقت تصدیق کے بعد۔</span><br>Opening hours not verified yet.</p>
-    </div>
-    <div class="visit-card">
-      <p class="v-urdu" dir="rtl" lang="ur">نمبر</p>
-      <p class="v-label">Phone / WhatsApp</p>
-      <p class="v-main">Placeholder</p>
-      <p class="v-sub"><span class="urdu" dir="rtl" lang="ur">نمبر تصدیق کے لیے کال کریں۔</span><br>Neeche wale buttons abhi placeholder hain.</p>
-    </div>
-  </div>
+  <p class="sec-sub"><span class="urdu" dir="rtl" lang="ur">ایبٹ آباد</span><br>Abbottabad · Exact address, hours and contact details are awaiting confirmation. Save your slip for reference.</p>
 </section>
 
 <footer>
   <p class="foot-big">Ateeq <span class="urdu" dir="rtl" lang="ur">عتیق ہیئر ڈریسر</span></p>
   <div class="foot-row">
-    <p><b>Concept preview by Bansol</b> · Sample prices throughout.<br>Phone, address aur timings verified nahi — call to confirm.</p>
+    <p><b>Concept preview by Bansol</b> · Sample prices throughout.<br>No appointments are made online.</p>
     <p>Abbottabad · <span class="urdu" dir="rtl" lang="ur" style="font-size:16px;line-height:2">کرسی آپ کی، اسٹائل ہمارا</span></p>
   </div>
 </footer>
 
-<!-- sticky call / whatsapp placeholders -->
+
 <div class="sticky-bar">
   <div class="sticky-inner">
-    <button class="sticky-btn" id="callBtn" type="button">Call karo<small>Placeholder · Number confirm karna hai</small></button>
-    <button class="sticky-btn wa" id="waBtn" type="button">WhatsApp<small>Placeholder · Number confirm karna hai</small></button>
+    <button class="sticky-btn" id="ratesBtn" type="button">Rates dekho<small>Sample prices</small></button>
+    <button class="sticky-btn wa" id="planBtn" type="button">Slip banao<small>Plan a visit</small></button>
   </div>
 </div>
 
@@ -983,13 +980,13 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
   function slipText(){
     var s = byId(bookService.value);
     var name = bookName.value.trim() || "—";
-    return "ATEEQ HAIRDRESSER — Booking Slip (Concept preview)\n" +
+    return "ATEEQ HAIRDRESSER — Visit plan\n" +
       "Naam: " + name + "\n" +
       "Din: " + days[book.day].full + "\n" +
       "Waqt: " + book.time + "\n" +
       "Service: " + s.name + " (" + s.mins + " min)\n" +
       "Sample rate: Rs " + fmt(s.price) + "\n" +
-      "Note: Slip only — booking confirm nahi, number confirm hona baaki hai.";
+      "Note: This plan does not reserve a chair.";
   }
   function updateSlip(){
     var s = byId(bookService.value);
@@ -1161,14 +1158,13 @@ footer{border-top:1px solid #26262A;padding:44px clamp(20px,5vw,72px) 30px;max-w
   }
   updateGroom(false);
 
-  /* ---------- sticky placeholders ---------- */
-  function placeholderToast(kind){
-    toast('<span class="urdu" dir="rtl" lang="ur">نمبر تصدیق کے لیے کال کریں</span><br>' +
-      kind + " button placeholder hai — Ateeq ka asal number abhi verified nahi. Number milte hi yahan lag jayega.");
-  }
-  document.getElementById("callBtn").addEventListener("click", function(){ placeholderToast("Call"); });
-  document.getElementById("waBtn").addEventListener("click", function(){ placeholderToast("WhatsApp"); });
-
+  document.getElementById('ratesBtn').onclick=function(){location.hash='prices'};
+  document.getElementById('planBtn').onclick=function(){location.hash='book'};
+  document.getElementById('savePlan').onclick=function(){
+    var file=URL.createObjectURL(new Blob([slipText()],{type:'text/plain;charset=utf-8'}));
+    var a=document.createElement('a');a.href=file;a.download='Ateeq-visit.txt';a.click();
+    setTimeout(function(){URL.revokeObjectURL(file)},1500);
+  };
   /* ---------- reveal on scroll ---------- */
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if(reduceMotion || !("IntersectionObserver" in window)){
